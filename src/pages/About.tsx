@@ -495,7 +495,7 @@ export default function About() {
                         <div className="flex justify-center mb-2">
                           {value.icon}
                         </div>
-                        <h3 className="font-medium">{value.name}</h3>
+                        <h3 className="text-sm font-medium">{value.name}</h3>
                       </div>
                     </div>)}
                 </div>
