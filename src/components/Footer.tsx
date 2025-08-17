@@ -1,10 +1,21 @@
 import { Link } from "react-router-dom";
+import { useTheme } from "./ThemeProvider";
+
 export function Footer() {
+  const { theme } = useTheme();
+  
   return <footer className="bg-secondary/20 dark:bg-secondary/10 py-12">
       <div className="container mx-auto px-4">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           <div>
-            <h3 className="text-lg font-semibold mb-4">Portfolio</h3>
+            <h3 className="text-lg font-semibold mb-4 flex items-center gap-2">
+              <img 
+                src={theme === "dark" ? "/darkfavicon.png" : "/favicon.png"} 
+                alt="Portfolio" 
+                className="h-10 w-10" 
+              />
+              Rohan
+            </h3>
             <p className="text-muted-foreground mb-4">Creating digital experiences with focus on design and functionality.</p>
             <div className="flex space-x-4">
               <a href="https://github.com/rohan-sm/" target="_blank" rel="noopener noreferrer" className="hover:text-accent transition-colors">
@@ -51,7 +62,7 @@ export function Footer() {
         
         <div className="mt-8 pt-8 border-t border-border dark:border-dark-border">
           <p className="text-center text-muted-foreground text-sm">
-            © {new Date().getFullYear()} Portfolio. All rights reserved.
+            © {new Date().getFullYear()} Rohan S M. All rights reserved.
           </p>
         </div>
       </div>

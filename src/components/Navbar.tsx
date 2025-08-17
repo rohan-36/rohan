@@ -33,7 +33,11 @@ export function Navbar() {
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between">
           <Link to="/" className="text-xl font-bold text-accent dark:text-accent hover:text-accent/80 dark:hover:text-accent/80 transition-colors">
-            Portfolio
+            <img 
+              src={theme === "dark" ? "/darkfavicon.png" : "/favicon.png"} 
+              alt="Portfolio" 
+              className="h-12 w-12" 
+            />
           </Link>
           
           {/* Desktop Navigation - Updated order with About next to Home */}
