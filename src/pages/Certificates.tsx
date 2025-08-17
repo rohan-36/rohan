@@ -59,21 +59,31 @@ const experienceData = {
     ]
   },
   "intern": {
-    title: "Web Developer Intern",
-    company: "Startup Ventures",
-    period: "June 2019 - February 2020",
-    description: "Started my professional journey by learning modern development practices and contributing to client projects.",
+    title: "In-Residence Intern",
+    company: "Polygnan (Startup)",
+    period: "Feb–Mar 2025",
+    description: "Contributed to AI automation and no-code tool development in a fast-paced startup environment, gaining valuable experience in cross-functional collaboration and adaptive thinking.",
     responsibilities: [
-      "Assisted in building and maintaining client websites",
-      "Learned modern development workflows and best practices",
-      "Implemented responsive designs from Figma mockups",
-      "Created documentation for internal developer tools"
+      "Contributed to AI automation and no-code tool development in a fast-paced startup environment",
+      "Participated in education model design focused on holistic learning approaches",
+      "Gained real-world experience in cross-functional collaboration and adaptive thinking",
+      "Developed skills in balancing professional and personal dynamics in a live-work environment"
     ],
     images: [
       {
-        url: "https://images.unsplash.com/photo-1487058792275-0ad4aaf24ca7?w=800&h=600&fit=crop",
-        alt: "Learning development workflows",
-        caption: "Getting familiar with modern development tools and practices"
+        url: "https://images.unsplash.com/photo-1488590528505-98d2b5aba04b?w=800&h=600&fit=crop",
+        alt: "AI automation development",
+        caption: "Working on AI automation and no-code tool development"
+      },
+      {
+        url: "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=800&h=600&fit=crop",
+        alt: "Education model design",
+        caption: "Participating in education model design for holistic learning"
+      },
+      {
+        url: "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800&h=600&fit=crop",
+        alt: "Startup collaboration",
+        caption: "Cross-functional collaboration in a fast-paced startup environment"
       }
     ]
   }

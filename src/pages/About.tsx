@@ -380,11 +380,9 @@ export default function About() {
                 <h2 className="text-2xl font-bold mb-6">My Story</h2>
                 
                 <div className="space-y-6">
-                  <p>I’m Rohan S M, a Computer Science undergrad from PESCE Mandya, Karnataka. I didn’t enter engineering with a spark—but somewhere along the way, curiosity lit the fire. I began in December 2022, navigating it like most students: following the rules. But the deeper I got, the more I realized tech isn’t just about code or grades—it’s about making things speak, solving real-world problems, and building tools that simplify life.</p>
+                  <p>I didn't walk into engineering with a grand vision—it started ordinary. But somewhere along the way, curiosity turned routine into exploration. I realized tech isn't just about grades or syntax; it's about solving real problems and building systems that actually work for people. That perspective taught me that UI exists for clarity, and AI or automation is valuable not as buzzwords but as tools for speed, scale, and impact.</p>
                   
-                  <p>My journey took shape when I understood that UI isn’t for beauty, it’s for clarity; AI isn’t for play, it’s for speed and impact. That clarity drove me to explore FastAPI, DevOps, cybersecurity, and even operating systems—not in isolation, but together. I don’t chase certifications; I chase understanding. I love taking messy problems and translating them into structured systems that people can actually use.</p>
-                  
-                  <p>I don’t just chase deadlines—I race them. I like my work clean, my design loud in silence, and my results too obvious to ignore. I believe good work doesn’t need a mic, it just needs to work. Fast, focused, and built with intent—that’s how I roll.</p>
+                  <p>Along this journey, I've dug into FastAPI and explored DevOps practices, while also developing a strong interest in AI and cybersecurity. What excites me is not collecting certificates, but understanding how things truly fit together. I enjoy untangling messy problems, structuring them into usable solutions, and crafting work that speaks for itself—clean, intentional, and built with clarity.</p>
                   
                   <blockquote className="border-l-4 border-accent pl-4 italic py-2">
                     "The details are not the details. They make the design."
@@ -406,12 +404,12 @@ export default function About() {
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                   <div className="bg-card dark:bg-dark-card rounded-xl p-6 shadow-md">
                     <h3 className="text-xl font-semibold mb-4">Playful Engineering</h3>
-                    <p className="text-muted-foreground">For me, engineering is like gameplay — full of discovery, trial, and clever shortcuts. I work best when I’m having fun with the process, exploring new tools, breaking things just to fix them better, and building stuff that makes people go, “Oh, that’s neat!”</p>
+                    <p className="text-muted-foreground">For me, engineering is like gameplay — full of discovery, trial, and clever shortcuts. I work best when I'm having fun with the process, exploring new tools, breaking things just to fix them better, and building stuff that makes people go, "Oh, that's neat!"</p>
                   </div>
                   
                   <div className="bg-card dark:bg-dark-card rounded-xl p-6 shadow-md">
                     <h3 className="text-xl font-semibold mb-4">Make It Speak Human</h3>
-                    <p className="text-muted-foreground">I believe tech should feel like a conversation, not a puzzle. Whether it’s a CLI dashboard, a blog, or a backend API, I build with the mindset that the simplest tool that solves the problem wins. If it doesn’t make sense to the user, it’s not finished yet.</p>
+                    <p className="text-muted-foreground">I believe tech should feel like a conversation, not a puzzle. Whether it's a CLI dashboard, a blog, or a backend API, I build with the mindset that the simplest tool that solves the problem wins. If it doesn't make sense to the user, it's not finished yet.</p>
                   </div>
                   
                   <div className="bg-card dark:bg-dark-card rounded-xl p-6 shadow-md">
@@ -425,83 +423,85 @@ export default function About() {
                   
                   <div className="bg-card dark:bg-dark-card rounded-xl p-6 shadow-md">
                     <h3 className="text-xl font-semibold mb-4">Integrity Over Optics</h3>
-                    <p className="text-muted-foreground">Titles, trends, or shiny features don’t move me—outcomes do. Whether I’m organizing a blood drive, mentoring juniors, or testing a machine learning model, I show up honestly, follow through, and care deeply about the real impact of what I build or support.</p>
+                    <p className="text-muted-foreground">Titles, trends, or shiny features don't move me—outcomes do. Whether I'm organizing a blood drive, mentoring juniors, or testing a machine learning model, I show up honestly, follow through, and care deeply about the real impact of what I build or support.</p>
                   </div>
-                </div>
-              </section>
-              
-              {/* Milestones Preview Section */}
-              <section className="mb-16 section">
-                <div className="flex justify-between items-center mb-6">
-                  <h2 className="text-2xl font-bold">Milestones</h2>
-                  <Link to="/milestones" className="text-accent hover:text-accent/80 font-medium inline-flex items-center transition-colors">
-                    View All
-                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="ml-1">
-                      <line x1="5" y1="12" x2="19" y2="12"></line>
-                      <polyline points="12 5 19 12 12 19"></polyline>
-                    </svg>
-                  </Link>
-                </div>
-                
-                <div className="space-y-6">
-                  <div className="bg-card dark:bg-dark-card rounded-xl p-6 shadow-md">
-                    <div className="flex items-center gap-4 mb-4">
-                      <div className="bg-accent/10 p-3 rounded-lg">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="text-accent">
-                          <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
-                        </svg>
-                      </div>
-                      <div>
-                        <h3 className="text-xl font-semibold">Organizer of 19th ISTE Student State Convention</h3>
-                        <p className="text-muted-foreground">Sept 2024 - Jan 2025</p>
-                      </div>
-                    </div>
-                    <p className="text-muted-foreground">
-                      Led the organization of the 19th ISTE Student State Convention, coordinating multiple teams 
-                      and managing logistics for a large-scale educational event.
-                    </p>
-                  </div>
-                  
-                  <div className="bg-card dark:bg-dark-card rounded-xl p-6 shadow-md">
-                    <div className="flex items-center gap-4 mb-4">
-                      <div className="bg-accent/10 p-3 rounded-lg">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="text-accent">
-                          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-                          <polyline points="7 10 12 15 17 10"></polyline>
-                          <line x1="12" y1="15" x2="12" y2="3"></line>
-                        </svg>
-                      </div>
-                      <div>
-                        <h3 className="text-xl font-semibold">Volunteer in Hacksprint 4.0</h3>
-                        <p className="text-muted-foreground">Sept 2024 - Jan 2025</p>
-                      </div>
-                    </div>
-                    <p className="text-muted-foreground">
-                      Volunteered for Hacksprint 4.0, contributing to hackathon organization 
-                      and supporting participants in their innovative project development.
-                    </p>
-                  </div>
-                </div>
-              </section>
-              
-              {/* Interests Section - reverted to previous version with click navigation */}
-              <section className="section">
-                <h2 className="text-2xl font-bold mb-6">My Interests</h2>
-                
-                <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
-                  {/* Clickable interest cards */}
-                  {Object.entries(interestDetails).map(([key, value]) => <div key={key} className="bg-card dark:bg-dark-card rounded-xl p-4 text-center shadow-md hover:border hover:border-accent/30 transition-all cursor-pointer" onClick={() => openInterestModal(key)}>
-                      <div className="flex flex-col items-center justify-center gap-2 p-2">
-                        <div className="flex justify-center mb-2">
-                          {value.icon}
-                        </div>
-                        <h3 className="text-sm font-medium">{value.name}</h3>
-                      </div>
-                    </div>)}
                 </div>
               </section>
             </div>
           </div>
+          
+          {/* Milestones Section - Full Width */}
+          <section className="mt-20 mb-20 section">
+            <div className="flex justify-between items-center mb-8">
+              <h2 className="text-3xl font-bold">Milestones</h2>
+              <Link to="/milestones" className="text-accent hover:text-accent/80 font-medium inline-flex items-center transition-colors">
+                View All
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="ml-1">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </Link>
+            </div>
+            
+            <div className="space-y-8">
+              <div className="bg-card dark:bg-dark-card rounded-xl p-8 shadow-md">
+                <div className="flex items-center gap-4 mb-4">
+                  <div className="bg-accent/10 p-3 rounded-lg">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="text-accent">
+                      <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                    </svg>
+                  </div>
+                  <div>
+                    <h3 className="text-xl font-semibold">Organizer of 19th ISTE Student State Convention</h3>
+                    <p className="text-muted-foreground">Sept 2024 - Jan 2025</p>
+                  </div>
+                </div>
+                <p className="text-muted-foreground">
+                  Led the organization of the 19th ISTE Student State Convention, coordinating multiple teams 
+                  and managing logistics for a large-scale educational event.
+                </p>
+              </div>
+              
+              <div className="bg-card dark:bg-dark-card rounded-xl p-8 shadow-md">
+                <div className="flex items-center gap-4 mb-4">
+                  <div className="bg-accent/10 p-3 rounded-lg">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="text-accent">
+                      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                      <polyline points="7 10 12 15 17 10"></polyline>
+                      <line x1="12" y1="15" x2="12" y2="3"></line>
+                    </svg>
+                  </div>
+                  <div>
+                    <h3 className="text-xl font-semibold">Volunteer in Hacksprint 4.0</h3>
+                    <p className="text-muted-foreground">Sept 2024 - Jan 2025</p>
+                  </div>
+                </div>
+                <p className="text-muted-foreground">
+                  Volunteered for Hacksprint 4.0, contributing to hackathon organization 
+                  and supporting participants in their innovative project development.
+                </p>
+              </div>
+            </div>
+          </section>
+          
+          {/* My Interests Section - Full Width */}
+          <section className="mb-20 section">
+            <h2 className="text-3xl font-bold mb-8">My Interests</h2>
+            
+            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-6">
+              {/* Clickable interest cards */}
+              {Object.entries(interestDetails).map(([key, value]) => (
+                <div key={key} className="bg-card dark:bg-dark-card rounded-xl p-6 text-center shadow-md hover:border hover:border-accent/30 transition-all cursor-pointer hover:scale-105" onClick={() => openInterestModal(key)}>
+                  <div className="flex flex-col items-center justify-center gap-3">
+                    <div className="flex justify-center mb-2">
+                      {value.icon}
+                    </div>
+                    <h3 className="text-sm font-medium">{value.name}</h3>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </section>
         </div>
         <ScrollReveal />
       </div>
