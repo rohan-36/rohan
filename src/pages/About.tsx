@@ -68,14 +68,15 @@ export default function About() {
         </svg>,
       name: "Music"
     },
-    gaming: {
+    cooking: {
       icon: <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="text-accent">
-          <rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect>
-          <rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect>
-          <line x1="6" y1="6" x2="6.01" y2="6"></line>
-          <line x1="6" y1="18" x2="6.01" y2="18"></line>
+          <path d="M9 2h6v2H9z"></path>
+          <path d="M4 6h16v2H4z"></path>
+          <path d="M6 10v8a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2v-8"></path>
+          <path d="M8 14h8"></path>
+          <path d="M8 18h8"></path>
         </svg>,
-      name: "Gaming"
+      name: "Cooking"
     },
     talkingToAnimals: {
       icon: <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="text-accent">
@@ -207,24 +208,24 @@ export default function About() {
         }
       ]
     },
-    gaming: {
-      title: "Gaming Enthusiast",
-      description: "Gaming has been a passion since childhood. I enjoy both playing and analyzing games from a design and technical perspective.",
+    cooking: {
+      title: "Cooking Enthusiast",
+      description: "Cooking has been a passion since childhood. I enjoy both preparing and experimenting with different cuisines. It's a way to express creativity and bring joy to others through food.",
       details: [
-        "Strategy Games",
-        "RPG Adventures",
-        "Indie Game Discovery",
-        "Game Design Analysis"
+        "Home-Cooked Meals",
+        "Experimental Recipes",
+        "Culinary Arts",
+        "Family Recipes"
       ],
-      image: "https://images.unsplash.com/photo-1542751371-adc38448a05e?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1287&q=80",
+      image: "https://images.unsplash.com/photo-1517248138617-b63457c1771a?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1287&q=80",
       gallery: [
         {
-          image: "https://images.unsplash.com/photo-1511512578047-dfb367046420?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1287&q=80",
-          caption: "My gaming setup where I explore different worlds and challenge my strategic thinking."
+          image: "https://images.unsplash.com/photo-1517248138617-b63457c1771a?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1287&q=80",
+          caption: "My home kitchen where I experiment with different cuisines and create delicious meals for my family."
         },
         {
-          image: "https://images.unsplash.com/photo-1542751371-adc38448a05e?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1287&q=80",
-          caption: "Indie games that showcase innovative design and creative storytelling approaches."
+          image: "https://images.unsplash.com/photo-1517248138617-b63457c1771a?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1287&q=80",
+          caption: "Family recipes that have been passed down through generations and bring comfort and joy to gatherings."
         }
       ]
     }
